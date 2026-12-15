@@ -1,0 +1,6 @@
+seed,train_n,test_n,test_fingerprints_exactly_matching_train
+11,1400,600,0
+23,1400,600,0
+37,1400,600,0
+53,1400,600,0
+71,1400,600,0
